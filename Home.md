@@ -23,7 +23,7 @@ This wiki is continuously updated and can be improved by the community.
 
 ## 💡 About This Wiki
 
-This wiki is based on the official manual (v1.1.0) :contentReference[oaicite:0]{index=0} and extended with release notes and community contributions.
+This wiki is based on the official manual (v1.1.0) and extended with release notes and community contributions.
 
 If you find missing information or want to improve something:
 👉 Open an issue or edit the wiki directly.
