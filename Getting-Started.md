@@ -1,7 +1,7 @@
 # Getting Started
 
 
-<img width="1278" height="398" alt="image" src="https://github.com/user-attachments/assets/94649377-ed3f-4fb6-86bb-e91335928527" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/94649377-ed3f-4fb6-86bb-e91335928527" />
 
 ## 1. Power & Connections
 
