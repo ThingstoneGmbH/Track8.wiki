@@ -19,12 +19,12 @@
 - [Settings and Projects](Settings-and-Projects)
 - [Utility](Utility)
 
-## 🧠 Concepts
-- [Track8 Feature Design Principles](Track8-Feature-Design-Principles)
-
 ## 🛠 Maintenance
 - [Updates](Updates)
 - [Troubleshooting](Troubleshooting)
+
+## 🧠 Concepts
+- [Track8 Feature Design Principles](Track8-Feature-Design-Principles)
 
 ## ⚠️ Legal
 - [Safety and Compliance](Safety-and-Compliance)
