@@ -1,20 +1,101 @@
 # Editing Audio
 
-## Volume / Pan Automation
+Track8 uses a **destructive editing model**:
+- Edits are written directly to WAV files
+- Undo is available
+- No hidden clips or regions
 
-- Draw automation via touchscreen
-- Supports:
-  - Volume
-  - Pan
-  - Track FX
+---
 
-## Edit Mode
+## 🖥 Audio Edit (Volume / Pan)
 
-- Select region (start/end)
-- Cut / Copy / Paste
+![Audio Edit Automation](images/audio_edit_automation.png)
 
-## Nudge
+### Encoders
 
-- Move audio by grid amount
-- Preview before committing
+| Encoder | Function |
+|--------|---------|
+| 1 | Select Track |
+| 2 | Jump resolution (ms / grid) |
+| 7 | Zoom (1x → 2048x) |
+| 8 | Scroll timeline |
+
+---
+
+## 🎛 Automation
+
+You can draw automation for:
+
+- Volume
+- Pan
+- Track FX:
+  - Filter
+  - Compressor
+  - Sends
+
+### Behavior
+
+- Automation is drawn via **touchscreen**
+- Active automation = **green**
+- Multiple automation lanes can coexist
+
+---
+
+### 🧹 Clearing Automation
+
+- `Shift + Track 1` → Clear Volume
+- `Shift + Track 2` → Clear Pan
+- `Shift + Track 3` → Clear Track FX
+
+---
+
+## ✂️ Region Editing
+
+![Audio Edit Region](images/audio_edit_region.png)
+
+### Workflow
+
+1. Select start position
+2. Select end position
+3. Apply:
+   - Cut
+   - Copy
+   - Paste
+
+### Rules
+
+- Paste always happens at **playhead**
+- Operations only affect selected region
+
+---
+
+## ↔️ Nudge Editing
+
+![Audio Edit Nudge](images/audio_edit_nudge.png)
+
+### What it does
+
+- Moves selected audio by grid amount
+
+### Behavior
+
+- Preview before commit
+- Orange highlight = active nudge
 - Confirm via encoder press
+
+### Cancel
+
+- Switch screen OR
+- Press nudge selector
+
+---
+
+## ⚠️ Important Concept
+
+Unlike DAWs:
+
+- No clips
+- No non-destructive edits
+- Everything modifies the underlying audio
+
+👉 This is intentional (tape workflow)
