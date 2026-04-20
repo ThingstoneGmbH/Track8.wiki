@@ -1,26 +1,94 @@
 # Editing MIDI
 
-## Note Editing
+## 🖥 MIDI Edit (Notes)
 
-- Adjust:
-  - Start
-  - Length
-  - Velocity
-  - Pitch
+![MIDI Note Edit](images/midi_note_edit.png)
 
-## Step Recording
+---
+
+## 🎹 Note Editing
+
+### Editable Parameters
+
+- Start
+- Length
+- Velocity
+- Pitch (Note)
+
+---
+
+### Workflow
+
+1. Select note
+2. Press encoder (3–6)
+3. Edit value
+4. Press again to confirm
+
+Unconfirmed edits are discarded when leaving screen.
+
+---
+
+## ⏱ Grid System
+
+- Controls timing resolution
+- Affects:
+  - Step recording
+  - Quantize
+  - Nudge
+
+---
+
+## ➕ Step Recording
 
 - Adds note at playhead
-- Moves forward by grid
+- Advances playhead automatically
+- Length = grid size
 
-## Tools
+---
 
-- Quantize (with swing/humanize)
-- Velocity scaling
-- Nudge
+## 🛠 MIDI Tools
 
-## CC & Automation
+![MIDI Edit Tools](images/midi_edit_tools.png)
 
-- Draw CC via touchscreen
+### Quantize
+- Snaps notes to grid
+- Adjustable strength (%)
+
+### Humanize / Swing
+- Adds timing variation
+
+### Velocity
+- Scales note velocity
+
+### Nudge
+- Moves notes by grid
+
+---
+
+## 🎛 CC Editing
+
+![MIDI CC Edit](images/midi_cc_edit.png)
+
+### Behavior
+
+- Draw via touchscreen
 - Range: 0–127
-- Pitch bend supported
+
+### Types
+
+- Defined CCs (standard)
+- Undefined CCs (free)
+
+---
+
+### Special Cases
+
+- Pedal CC → ON/OFF only (0/127)
+- Pitch Bend → separate lane
+
+---
+
+### Clearing
+
+- `Shift + Track 3` → Clear CC
+- `Shift + Track 4` → Clear Pitch Bend
