@@ -4,6 +4,7 @@
 - [Home](Home)
 - [Design Principles](Track8-Feature-Design-Principles)
 - [Getting Started](Getting-Started)
+- [User Interface](User-Interface)
 
 ## 🎛 Core Workflow
 - [Audio Workflow](Audio-Workflow)
@@ -16,7 +17,6 @@
 - [External Audio](External-Audio)
 
 ## ⚙️ System
-- [User Interface](User-Interface)
 - [Settings and Projects](Settings-and-Projects)
 - [Utility](Utility)
 
