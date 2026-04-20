@@ -1,5 +1,9 @@
 # Track8 Wiki
 
+**THIS IS CURRENTLY WORK IN PROGRESS**
+<img width="900" alt="underConstruction" src="https://github.com/user-attachments/assets/bb746d10-290f-4888-a9d9-ae210284eff9" />
+
+
 Welcome to the **Track8 Wiki** — the living manual for Thingstone Track8.
 
 This wiki is continuously updated and can be improved by the community.
