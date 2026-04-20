@@ -1,5 +1,8 @@
 # Getting Started
 
+
+<img width="1278" height="398" alt="image" src="https://github.com/user-attachments/assets/94649377-ed3f-4fb6-86bb-e91335928527" />
+
 ## 1. Power & Connections
 
 - Connect USB-C power supply (PD, ≥9V, ≥20W)
@@ -9,7 +12,7 @@
 
 ## 2. Select Input
 
-- Press **Input Selector**
+- Select the Input source with the 3-Way switch
 - Play your instrument
 - Adjust **Input Gain**
 - Avoid clipping (red)
