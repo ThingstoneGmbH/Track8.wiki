@@ -11,6 +11,7 @@ This wiki is continuously updated and can be improved by the community.
 
 ## 🚀 Quick Links
 
+- [Design Principles](Track8-Feature-Design-Principles)
 - [Getting Started](Getting-Started)
 - [Audio Workflow](Audio-Workflow)
 - [MIDI Workflow](MIDI-Workflow)
