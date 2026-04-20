@@ -11,8 +11,7 @@ Track8 is built around a **tape-style linear workflow** with:
 
 ## 🖥 Audio Overview Screen
 
-![Audio Overview](images/audio_overview.png)
-
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/58be5741-7893-4827-9e33-e358128f1534" />
 ### Controls
 
 #### 🎛 Track Encoders
