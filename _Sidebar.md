@@ -2,7 +2,6 @@
 
 ## 🚀 Getting Started
 - [Home](Home)
-- [Design Principles](Track8-Feature-Design-Principles)
 - [Getting Started](Getting-Started)
 - [User Interface](User-Interface)
 
