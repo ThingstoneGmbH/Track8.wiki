@@ -17,8 +17,13 @@
 ## Threshold Recording
 
 - Auto-start recording on signal
+- TODO: Describe auto pause/resume feature
 
 ## MIDI Sync
 
 - CLOCK or MTC
 - Master or Slave
+
+## Debug 
+
+- TODO: Describe features available on debug page
