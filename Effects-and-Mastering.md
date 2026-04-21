@@ -78,6 +78,8 @@ Access via → arrow from Master FX
 
 ![Track FX](images/track_fx.png)
 
+- Access via `Shift-⚡︎` 
+
 ---
 
 ### Filter
