@@ -53,6 +53,8 @@ You can draw automation for:
 
 ![Audio Edit Region](images/audio_edit_region.png)
 
+TODO: Describe how to switch between single track and multi-track editing
+
 ### Workflow
 
 1. Select start position
