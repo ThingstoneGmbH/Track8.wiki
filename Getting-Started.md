@@ -5,7 +5,7 @@
 
 ## 1. Power & Connections
 
-- Connect USB-C power supply (PD, ≥9V, ≥20W)
+- Connect USB-C power supply (PD, 9V, ≥20W)
 - Connect headphones or speakers
 - Connect instrument or microphone
 - Enable 48V only for condenser microphones
