@@ -21,6 +21,7 @@ Track8 uses a **destructive editing model**:
 
 ## 🖥 Audio Edit (Volume / Pan)
 
+TODO: missing image
 ![Audio Edit Automation](images/audio_edit_automation.png)
 
 ### Encoders
@@ -85,17 +86,19 @@ TODO: Describe how to switch between single track and multi-track editing
 
 ## ↔️ Nudge Editing
 
+TODO: screenshot of nudge editing interface
+
 ![Audio Edit Nudge](images/audio_edit_nudge.png)
 
 ### What it does
 
-- Moves selected audio by grid amount
+- Moves selected audio by grid amount; change grid amount via encoder 2
 
 ### Behavior
 
 - Preview before commit
-- Orange highlight = active nudge
-- Confirm via encoder press
+- Highlighted region = active nudge
+- Confirm via press of the "Nudge" encoder
 
 ### Cancel
 
@@ -104,12 +107,14 @@ TODO: Describe how to switch between single track and multi-track editing
 
 ---
 
-## Clipboard Modifier Actions
+## :clipboard: Clipboard Modifier Actions
 
-Introduced in 1.1.3-SNAPSHOT
+TODO: screenshot of clipboard modifier interface
+
+This is a new feature introduced in 1.1.3-SNAPSHOT
 
 - To activate touch the "Clipboard" icons in the lower left corner of the screen
-- Once activated you can perform the following actions on contents clipboard:
+- Once activated you can perform the following actions on the contents of the clipboard:
 
   - VOLUME: VOLUME, PAN, FADE
   - TIME: SPEED, REPITCH, WARP
