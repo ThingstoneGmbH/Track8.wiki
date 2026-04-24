@@ -5,7 +5,19 @@ Track8 uses a **destructive editing model**:
 - Undo is available
 - No hidden clips or regions
 
----
+
+
+>[!IMPORTANT]
+>
+> Unlike DAWs:
+>
+> - No clips
+> - No non-destructive edits
+> - Everything modifies the underlying audio
+>
+> 👉 This is intentional (tape workflow)
+
+
 
 ## 🖥 Audio Edit (Volume / Pan)
 
@@ -92,12 +104,3 @@ TODO: Describe how to switch between single track and multi-track editing
 
 ---
 
-## ⚠️ Important Concept
-
-Unlike DAWs:
-
-- No clips
-- No non-destructive edits
-- Everything modifies the underlying audio
-
-👉 This is intentional (tape workflow)
