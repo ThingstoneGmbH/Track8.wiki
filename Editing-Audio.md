@@ -104,3 +104,16 @@ TODO: Describe how to switch between single track and multi-track editing
 
 ---
 
+## Clipboard Modifier Actions
+
+Introduced in 1.1.3-SNAPSHOT
+
+- To activate touch the "Clipboard" icons in the lower left corner of the screen
+- Once activated you can perform the following actions on contents clipboard:
+
+  - VOLUME: VOLUME, PAN, FADE
+  - TIME: SPEED, REPITCH, WARP
+  - REVERSE: REVERSE, SHUFFLE, STUTTER
+  - CRUSH: BITCRUSH, SAMPLE REDUCTION
+
+
