@@ -65,7 +65,7 @@ You can draw automation for:
 
 ## ✂️ Region Editing
 
-![Audio Edit Region](images/audio_edit_region.png)
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/70d1c7d3-b78f-4d9a-ae7e-11d66293e489" />
 
 TODO: Describe how to switch between single track and multi-track editing
 
@@ -89,7 +89,7 @@ TODO: Describe how to switch between single track and multi-track editing
 
 TODO: screenshot of nudge editing interface
 
-![Audio Edit Nudge](images/audio_edit_nudge.png)
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/3974134b-d52f-4cdc-9b1b-69b6cf9f5f1d" />
 
 ### What it does
 
