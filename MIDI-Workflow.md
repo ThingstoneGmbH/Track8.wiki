@@ -9,7 +9,8 @@ Track8 treats MIDI similarly to audio:
 
 ## 🖥 MIDI Overview
 
-![MIDI Overview](images/midi_overview.png)
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/e71a8634-c2ed-4276-8173-b2e348ba9439" />
+
 
 ### Track Behavior
 
