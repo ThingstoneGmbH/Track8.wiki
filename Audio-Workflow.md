@@ -25,6 +25,7 @@ Track8 is built around a **tape-style linear workflow** with:
 #### 🔘 Track Buttons
 - Select active track
 - `Shift + Track Button` → Mute / Unmute
+- `Audio Button + Track Button` → Solo / Un-solo
 
 ---
 
@@ -56,18 +57,16 @@ Track8 is built around a **tape-style linear workflow** with:
 - Streaming state
 - SSD usage
 
----
+--- 
 
-## 🎚 Gain Staging (Important)
+### Markers
 
-Typical flow:
-Input Gain → Track Volume → Master FX → Mastering → Output
+- Markers can be given textual labels (e.g. "Verse", "Chorus")
+- Touch marker to edit label
+- In the marker edit screen you can:
+  - Lock / Unlock marker - Locked markers are protected from deletion during editing operations (e.g. cut, clear all markers)
+  - Change BPM at marker position (affects timeline grid and tempo-synced FX) -- changed BPM applies to all content after marker position or until next marker with BPM change
 
-
-**Best practice:**
-- Keep input clean (no clipping)
-- Use Track Volume for balance
-- Use Mastering for final loudness
 
 ---
 
@@ -84,3 +83,15 @@ Input Gain → Track Volume → Master FX → Mastering → Output
 - Monitoring happens per track
 - Controlled via Settings (Monitoring ON/OFF)
 - Important when using microphones (feedback risk)
+
+---
+
+## 🎚 Gain Staging (Important)
+
+Typical flow:
+Input Gain → Track Volume → Master FX → Mastering → Output
+
+**Best practice:**
+- Keep input clean (no clipping)
+- Use Track Volume for balance
+- Use Mastering for final loudness
