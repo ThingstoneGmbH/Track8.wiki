@@ -49,7 +49,7 @@ Unconfirmed edits are discarded when leaving screen.
 
 ## 🛠 MIDI Tools
 
-![MIDI Edit Tools](images/midi_edit_tools.png)
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/01153be4-f329-4b4f-83c5-899e1cf6ea68" />
 
 ### Quantize
 - Snaps notes to grid
@@ -68,7 +68,7 @@ Unconfirmed edits are discarded when leaving screen.
 
 ## 🎛 CC Editing
 
-![MIDI CC Edit](images/midi_cc_edit.png)
+<img width="900" alt="Screenshot 2026-04-26 at 14 47 32" src="https://github.com/user-attachments/assets/9969c24c-942c-4559-beaa-1e9210263dba" />
 
 ### Behavior
 
