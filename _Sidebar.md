@@ -4,6 +4,9 @@
 - [Home](Home)
 - [Hardware Overview](Hardware-Overview)
   - [Front Plate](Hardware-Overview#front-plate)
+  - [Audio Path](Hardware-Overview#audio-path)
+  - [Connections](Hardware-Overview#connections)
+  - [Precautions](Hardware-Overview#precautions)
 - [Getting Started](Getting-Started)
 - [User Interface](User-Interface)
 
