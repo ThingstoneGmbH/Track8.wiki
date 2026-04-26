@@ -9,7 +9,7 @@ Track8 uses a **two-stage FX system**:
 
 ## 🖥 Master FX
 
-![Master FX](images/master_fx.png)
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/69c253b2-a6ff-4043-a923-03a81fb68318" />
 
 ---
 
@@ -48,7 +48,8 @@ Track8 uses a **two-stage FX system**:
 
 ## 🎚 Mastering Section
 
-![Mastering](images/mastering.png)
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/9667e838-b865-450f-87ff-3436b1633604" />
+
 
 Access via → arrow from Master FX
 
@@ -76,7 +77,8 @@ Access via → arrow from Master FX
 
 ## 🎛 Track FX
 
-![Track FX](images/track_fx.png)
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/20f2cc0b-b952-4f77-8edf-c274d26825cf" />
+
 
 - Access via `Shift-⚡︎` 
 
