@@ -110,7 +110,7 @@ TODO: screenshot of nudge editing interface
 
 ## :clipboard: Clipboard Modifier Actions
 
-TODO: screenshot of clipboard modifier interface
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/af777aeb-7710-473b-a0da-c86fc9e3ce1d" />
 
 This is a new feature introduced in 1.1.3-SNAPSHOT
 
