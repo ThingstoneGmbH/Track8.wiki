@@ -87,8 +87,6 @@ TODO: Describe how to switch between single track and multi-track editing
 
 ## ↔️ Nudge Editing
 
-TODO: screenshot of nudge editing interface
-
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/3974134b-d52f-4cdc-9b1b-69b6cf9f5f1d" />
 
 ### What it does
