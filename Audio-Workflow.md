@@ -11,10 +11,7 @@ Track8 is built around a **tape-style linear workflow** with:
 
 ## 🖥 Audio Overview Screen
 
-> [!NOTE]
-> PMM: Replace with the image from p. 8 of the PDF manual (including labels)
-
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/58be5741-7893-4827-9e33-e358128f1534" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/2a01a8d7-0e1c-4040-8be6-0c5ada771fe6" />
 
 ### Controls
 
