@@ -2,7 +2,8 @@
 
 ## 🖥 MIDI Edit (Notes)
 
-![MIDI Note Edit](images/midi_note_edit.png)
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/986e6ba0-d50e-4a7a-89cc-cf7b8857779e" />
+
 
 ---
 
