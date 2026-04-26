@@ -1,6 +1,6 @@
 # External Audio (>=v1.1.0)
 
-![External Audio Routing](images/external_audio.png)
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/cdc858f3-1cc3-4a97-a270-62a2b9066c02" />
 
 ---
 
