@@ -15,11 +15,21 @@
 ## 🎛 Core Workflow
 - [Audio Workflow](Audio-Workflow)
 - [Editing Audio](Editing-Audio)
+  - [Automation](Editing-Audio#-automation)
+  - [Region Editing](Editing-Audio#region-editing)
+  - [Nudge Editing](Editing-Audio#nudge-editing)
+  - [Clipboard Modifier](Editing-Audio#clipboard-clipboard-modifier-actions)
 - [MIDI Workflow](MIDI-Workflow)
 - [Editing MIDI](Editing-MIDI)
+  - [Note Editing](Editing-MIDI#-midi-edit-notes)
+  - [Midi Tools](Editing-MIDI#-midi-tools)
+  - [CC Editing](Editing-MIDI#-cc-editing)
 
 ## 🎚 Sound Design
 - [Effects and Mastering](Effects-and-Mastering)
+  - [Master Fx](Effects-and-Mastering#-master-fx)
+  - [Mastering Section](Effects-and-Mastering#-mastering-section)
+  - [Track Fx](Effects-and-Mastering#-track-fx)
 - [External Audio](External-Audio)
 
 ## ⚙️ System
