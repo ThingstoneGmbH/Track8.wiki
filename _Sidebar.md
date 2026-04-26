@@ -2,6 +2,7 @@
 
 ## 🚀 Getting Started
 - [Home](Home)
+- [Hardware Overview](Hardware-Overview)
 - [Getting Started](Getting-Started)
 - [User Interface](User-Interface)
 
