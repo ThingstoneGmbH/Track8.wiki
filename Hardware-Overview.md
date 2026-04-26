@@ -7,6 +7,7 @@
 
 ## Audio Path
 <img width="900" alt="Screenshot 2026-04-26 at 14 35 39" src="https://github.com/user-attachments/assets/ef3a279e-e012-4c04-8e7e-0fe41546b19e" />
+
 - Audio Converter work at 24bit/48kHz
 - Internal Signal path is entirely float32
 - WAV files are stored as IEEE 48kHz / 32 bit float
