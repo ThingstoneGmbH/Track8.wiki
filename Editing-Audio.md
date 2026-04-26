@@ -21,8 +21,8 @@ Track8 uses a **destructive editing model**:
 
 ## 🖥 Audio Edit (Volume / Pan)
 
-TODO: missing image
-![Audio Edit Automation](images/audio_edit_automation.png)
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/dc3f886d-3e33-4c03-9c3f-0e2cd5e9a526" />
+
 
 ### Encoders
 
