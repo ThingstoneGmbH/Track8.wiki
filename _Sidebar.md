@@ -3,6 +3,7 @@
 ## 🚀 Getting Started
 - [Home](Home)
 - [Hardware Overview](Hardware-Overview)
+  - [Front Plate](Hardware-Overview#front-plate)
 - [Getting Started](Getting-Started)
 - [User Interface](User-Interface)
 
