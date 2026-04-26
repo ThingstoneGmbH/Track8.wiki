@@ -9,6 +9,8 @@
   - [Precautions](Hardware-Overview#precautions)
 - [Getting Started](Getting-Started)
 - [User Interface](User-Interface)
+  - [Core Principles](User-Interface#core-principles)
+  - [Buttons and Shortcuts](User-Interface#buttons-and-shortcuts)
 
 ## 🎛 Core Workflow
 - [Audio Workflow](Audio-Workflow)
