@@ -74,6 +74,25 @@ Track8 is built around a **tape-style linear workflow** with:
 - Only **unmuted tracks** are included in Cut/Copy All Operations (<picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_shift-dark.svg"><img alt="shift" src="icons/individual/track8_shift-light.svg" width="24"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_plus-dark.svg"><img alt="plus" src="icons/individual/track8_plus-light.svg" width="12"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_cut-area-dark.svg"><img alt="cut-area" src="icons/individual/track8_cut-area-light.svg" width="24"></picture> / <picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_shift-dark.svg"><img alt="shift" src="icons/individual/track8_shift-light.svg" width="24"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_plus-dark.svg"><img alt="plus" src="icons/individual/track8_plus-light.svg" width="12"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_copy-area-dark.svg"><img alt="copy-area" src="icons/individual/track8_copy-area-light.svg" width="24"></picture> )  
 - The Clipboard is kept in Memory, and will be cleared when shutting down the device
 
+The clipboard can hold 8 minutes of audio. This has following implications on the Workflow. 
+- At most 8 minutes of audio can be Cut/Copied
+- If you Cut/Copy Multiple tracks, the sum cant be greater than 8 minutes
+  - Cut/Copy 8 tracks => The area can me 1 minute long
+ 
+
+---
+
+## 🚀 Undo / Redo 
+
+For Audio there is an Undo Stack of 8 minutes.
+- Every audio operation (record, cut, paste, nudge) moved the previous audio on the Undo stack
+- As the Stack is capped at 8 minutes, older Undo steps get discarded
+- As the Undo Stack has the same size as the Cut/Copy Limit, you can always undo once.
+
+Redo was recently introduced in [v1.1.2](https://github.com/ThingstoneGmbH/Track8/releases/tag/v1.1.2)
+- To Redo, hold <picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_shift-dark.svg"><img alt="shift" src="icons/individual/track8_shift-light.svg" width="24"></picture> and push Encoder8
+- You can Redo only once 
+
 ---
 
 ## 🎧 Monitoring Behavior
