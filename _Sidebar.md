@@ -20,7 +20,7 @@
   - [Automation](Editing-Audio#-automation)
   - [Region Editing](Editing-Audio#region-editing)
   - [Nudge Editing](Editing-Audio#nudge-editing)
-  - [Clipboard Modifier](Editing-Audio#clipboard-clipboard-modifier-actions)
+- [Audio Clipboard Modifier](Audio-Clipboard-Modifier)
 - [MIDI Overview](MIDI-Workflow)
 - [MIDI Edit](Editing-MIDI)
   - [Note Editing](Editing-MIDI#-midi-edit-notes)
