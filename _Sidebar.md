@@ -12,7 +12,7 @@
   - [Core Principles](User-Interface#core-principles)
   - [Buttons and Shortcuts](User-Interface#buttons-and-shortcuts)
 
-## 🎛 Core Workflow
+## 📺 Views 
 - [Audio Workflow](Audio-Workflow)
 - [Editing Audio](Editing-Audio)
   - [Automation](Editing-Audio#-automation)
