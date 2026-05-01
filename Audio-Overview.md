@@ -23,7 +23,7 @@ Track8 is built around a **tape-style linear workflow** with:
 #### 🔘 Track Buttons
 - Select active track
 - <picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_shift-dark.svg"><img alt="shift" src="icons/individual/track8_shift-light.svg" width="24"></picture> + `Track Button` → Mute / Unmute
-- `Audio Button + Track Button` → Solo / Un-solo
+- <picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_audio-overview-dark.svg"><img alt="audio-overview" src="icons/individual/track8_audio-overview-light.svg" width="24"></picture> + `Track Button` → Solo / Un-solo
 
 ---
 
