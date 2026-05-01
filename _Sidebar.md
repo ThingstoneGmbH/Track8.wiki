@@ -13,14 +13,14 @@
   - [Buttons and Shortcuts](User-Interface#buttons-and-shortcuts)
 
 ## 📺 Views 
-- [Audio Workflow](Audio-Workflow)
-- [Editing Audio](Editing-Audio)
+- [Audio Overview](Audio-Workflow)
+- [Audio Edit](Editing-Audio)
   - [Automation](Editing-Audio#-automation)
   - [Region Editing](Editing-Audio#region-editing)
   - [Nudge Editing](Editing-Audio#nudge-editing)
   - [Clipboard Modifier](Editing-Audio#clipboard-clipboard-modifier-actions)
-- [MIDI Workflow](MIDI-Workflow)
-- [Editing MIDI](Editing-MIDI)
+- [MIDI Overview](MIDI-Workflow)
+- [MIDI Edit](Editing-MIDI)
   - [Note Editing](Editing-MIDI#-midi-edit-notes)
   - [Midi Tools](Editing-MIDI#-midi-tools)
   - [CC Editing](Editing-MIDI#-cc-editing)
