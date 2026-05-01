@@ -21,18 +21,21 @@
 
 - Select track (1–8)
 - Press **Arm Record**
+- THe track is now ready to record
 
 ## 4. Record
 
 - Press **Play**
-- Press again to stop
+- Recording starts immediately at the playhead
+- Press **Play** again to stop
 
 ## 5. Playback
 
-- Press **Play / Pause**
-- Adjust volume via encoder
+- Press **Play**
+- Adjust Track Volume with the Track Encoder
 
 ## 6. Save / Export
 
 - Open **Settings**
-- Rename project or export to USB
+- Use Project Browser to rename your project
+- Or export a Mix to USB Datastore
