@@ -13,7 +13,7 @@
   - [Buttons and Shortcuts](User-Interface#buttons-and-shortcuts)
 
 ## 📺 Views 
-- [Audio Overview](Audio-Workflow)
+- [Audio Overview](Audio-Overview)
 - [Audio Edit](Editing-Audio)
   - [Automation](Editing-Audio#-automation)
   - [Region Editing](Editing-Audio#region-editing)
