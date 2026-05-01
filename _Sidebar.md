@@ -14,6 +14,8 @@
 
 ## 📺 Views 
 - [Audio Overview](Audio-Overview)
+  - [Clipboard System](Audio-Overview#-clipboard-system)
+  - [Undo/Redo](Audio-Overview#-undo--redo)
 - [Audio Edit](Editing-Audio)
   - [Automation](Editing-Audio#-automation)
   - [Region Editing](Editing-Audio#region-editing)
