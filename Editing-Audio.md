@@ -30,8 +30,8 @@ Track8 uses a **destructive editing model**:
 | Encoder | Function |
 |--------|---------|
 | 1 | Select Track |
-| 2 | Jump resolution (ms / grid) |
-| 7 | Zoom (1x → 2048x) |
+| 2 | Scroll resolution (ms / grid) |
+| 7 | Zoom (0.25x → 2048x) |
 | 8 | Scroll timeline |
 
 ---
@@ -50,16 +50,20 @@ You can draw automation for:
 ### Behavior
 
 - Automation is drawn via **touchscreen**
-- Active automation = **green**
+- Automated Values are rendered **green**
 - Multiple automation lanes can coexist
+
 
 ---
 
 ### 🧹 Clearing Automation
 
-- `Shift + Track 1` → Clear Volume
-- `Shift + Track 2` → Clear Pan
-- `Shift + Track 3` → Clear Track FX
+- Selectively delete an automation with <picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_shift-dark.svg"><img alt="shift" src="icons/individual/track8_shift-light.svg" width="24"></picture> + **touchscreen**
+- Delete all automation
+  - Volume: <picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_shift-dark.svg"><img alt="shift" src="icons/individual/track8_shift-light.svg" width="24"></picture> + Track Button 1
+  - Pan: <picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_shift-dark.svg"><img alt="shift" src="icons/individual/track8_shift-light.svg" width="24"></picture> + Track Button 2
+  - TrackFx: <picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_shift-dark.svg"><img alt="shift" src="icons/individual/track8_shift-light.svg" width="24"></picture> + Track Button 3
+    - TrackFx need to be cleared individually, <picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_shift-dark.svg"><img alt="shift" src="icons/individual/track8_shift-light.svg" width="24"></picture> + Track Button 3 only clears the selected TrackFx
 
 ---
 
@@ -67,7 +71,7 @@ You can draw automation for:
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/70d1c7d3-b78f-4d9a-ae7e-11d66293e489" />
 
-TODO: Describe how to switch between single track and multi-track editing
+Region Editing allows for fine grained editing of a single Track. In this mode you are not bound to the Regions set by Markers. 
 
 ### Workflow
 
@@ -81,7 +85,7 @@ TODO: Describe how to switch between single track and multi-track editing
 ### Rules
 
 - Paste always happens at **playhead**
-- Operations only affect selected region
+- Cut and Copy Operations only affect selected region
 
 ---
 
@@ -89,35 +93,23 @@ TODO: Describe how to switch between single track and multi-track editing
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/3974134b-d52f-4cdc-9b1b-69b6cf9f5f1d" />
 
-### What it does
-
-- Moves selected audio by grid amount; change grid amount via encoder 2
+Nudge moves selected audio on the timeline. The changes can be pre listened without committing the edit to tape. 
 
 ### Behavior
 
-- Preview before commit
+- Select start/end position with Encoders 5/6
+- Move the audio by turning Encoder 4
 - Highlighted region = active nudge
-- Confirm via press of the "Nudge" encoder
+- Pre listen the change by pressing play (It's useful to create a loop region around that change, so you can listen to the change repeatedly) 
+- Confirm the change by pushing Encoder 4
 
 ### Cancel
 
 - Switch screen OR
-- Press nudge selector
+- Press Track Button 8
 
 ---
 
-## :clipboard: Clipboard Modifier Actions
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/af777aeb-7710-473b-a0da-c86fc9e3ce1d" />
-
-This is a new feature introduced in [1.1.3](https://github.com/ThingstoneGmbH/Track8/releases/tag/v1.1.3)
-
-- To activate touch the "Clipboard" icons in the lower left corner of the screen
-- Once activated you can perform the following actions on the contents of the clipboard:
-
-  - VOLUME: VOLUME, PAN, FADE
-  - TIME: SPEED, REPITCH, WARP
-  - REVERSE: REVERSE, SHUFFLE, STUTTER
-  - CRUSH: BITCRUSH, SAMPLE REDUCTION
 
 
