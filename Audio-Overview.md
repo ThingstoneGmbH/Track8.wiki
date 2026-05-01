@@ -62,7 +62,7 @@ Track8 is built around a **tape-style linear workflow** with:
 - Markers can be given textual labels (e.g. "Verse", "Chorus")
 - Touch marker to edit label
 - In the marker edit screen you can:
-  - Lock / Unlock marker - Locked markers are protected from deletion during editing operations (e.g. cut, clear all markers)
+  - Lock / Unlock marker - Locked markers are protected from deletion during editing operations (<picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_shift-dark.svg"><img alt="shift" src="icons/individual/track8_shift-light.svg" width="24"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_plus-dark.svg"><img alt="plus" src="icons/individual/track8_plus-light.svg" width="12"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="icons/individual/track8_set-marker-dark.svg"><img alt="set-marker" src="icons/individual/track8_set-marker-light.svg" width="24"></picture>)
   - Change BPM at marker position (affects timeline grid and tempo-synced FX) -- changed BPM applies to all content after marker position or until next marker with BPM change
 
 
