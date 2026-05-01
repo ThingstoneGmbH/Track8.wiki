@@ -1,10 +1,8 @@
-# Audio Workflow
-
 ## Overview
 
 Track8 is built around a **tape-style linear workflow** with:
 - 8 audio tracks
-- destructive editing (with undo)
+- destructive editing (with multiple undo and 1 redo step)
 - real-time FX and automation
 
 ---
