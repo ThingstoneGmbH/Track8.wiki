@@ -1,9 +1,7 @@
-# MIDI Workflow
-
 Track8 treats MIDI similarly to audio:
-- Linear timeline
-- Per-track editing
-- Real-time + step recording
+- Linear timeline (linked to the audio timeline)
+- Per-track editing with Cut/Copy/Paste
+- Real-time + step recording (MIDI Edit view)
 
 ---
 
@@ -13,9 +11,12 @@ Track8 treats MIDI similarly to audio:
 
 
 ### Track Behavior
+Track8 aims to make Midi routing as simple as possible. Instead of listing all connected Midi devices Track8 introduces a Track to MIDI Channel mapping.
 
 - Each track = one MIDI channel
 - MIDI input → always routed to **active track**
+  - It does not matter on which MIDI Channel incoming notes/CCs are
+  - Channel Information of Incoming MIDI Signals is discarded and always routed to the selected Track
 
 ---
 
@@ -39,6 +40,9 @@ Press encoder to toggle mode.
 
 ### Clipboard
 - Same behavior as audio
+  - The indicator highlights the origin Track of the clipboard content
+  - Cut/Copy always adheres to the regions defined by Markers
+  - Paste always inserts at **Playhead** position
 
 ---
 
@@ -48,10 +52,3 @@ Press encoder to toggle mode.
 - Applies to MIDI recording
 
 ---
-
-## ⚠️ Important
-
-- MIDI input is **not channel-filtered**
-- Always routed to active track
-
-👉 This is different from traditional DAWs
